@@ -1,0 +1,37 @@
+[
+  {
+    "companySlug": "omv-petrom-s-a-",
+    "type": "INVEST",
+    "timestamp": "2026-01-06T16:14:58.677Z"
+  },
+  {
+    "companySlug": "moldova-vaslui",
+    "type": "PARTNER",
+    "timestamp": "2026-01-06T16:23:27.298Z"
+  },
+  {
+    "companySlug": "omv-petrom-s-a-",
+    "type": "BUY",
+    "timestamp": "2026-01-07T00:40:36.612Z"
+  },
+  {
+    "companySlug": "carpathia-capital-alternatywna-spolka-inwestycyjna-s-a-",
+    "type": "HIRE",
+    "timestamp": "2026-01-09T01:41:59.404Z"
+  },
+  {
+    "companySlug": "omv-petrom-s-a-",
+    "type": "HIRE",
+    "timestamp": "2026-01-09T02:39:52.899Z"
+  },
+  {
+    "companySlug": "omv-petrom-s-a-",
+    "type": "PARTNER",
+    "timestamp": "2026-01-09T02:58:21.395Z"
+  },
+  {
+    "companySlug": "s-p-e-e-h--hidroelectrica-s-a-",
+    "type": "PARTNER",
+    "timestamp": "2026-01-09T11:44:44.115Z"
+  }
+]

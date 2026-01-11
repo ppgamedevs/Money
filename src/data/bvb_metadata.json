@@ -1,0 +1,722 @@
+{
+    "H2O.RO": {
+        "cui": "13267213",
+        "employees": 5236,
+        "revenue": 12300000000,
+        "website": "https://www.hidroelectrica.ro",
+        "city": "București",
+        "socials": {
+            "facebook": "https://www.facebook.com/Hidroelectrica",
+            "linkedin": "https://www.linkedin.com/company/hidroelectrica",
+            "youtube": "https://www.youtube.com/channel/UC-Hidroelectrica"
+        }
+    },
+    "SNP.RO": {
+        "cui": "1590082",
+        "employees": 7207,
+        "revenue": 29692697896,
+        "website": "https://www.omvpetrom.com",
+        "city": "București",
+        "socials": {
+            "linkedin": "https://www.linkedin.com/company/omv-petrom",
+            "facebook": "https://www.facebook.com/OMVPetrom",
+            "youtube": "https://www.youtube.com/user/OMVPetrom"
+        }
+    },
+    "TLV.RO": {
+        "cui": "5022670",
+        "employees": 10000,
+        "revenue": 13317892643,
+        "website": "https://www.bancatransilvania.ro",
+        "city": "Cluj-Napoca",
+        "socials": {
+            "facebook": "https://www.facebook.com/BancaTransilvania",
+            "linkedin": "https://www.linkedin.com/company/banca-transilvania",
+            "instagram": "https://www.instagram.com/bancatransilvania",
+            "youtube": "https://www.youtube.com/user/BancaTransilvania"
+        }
+    },
+    "SNG.RO": {
+        "cui": "14056826",
+        "employees": 5462,
+        "revenue": 7530000000,
+        "website": "https://www.romgaz.ro",
+        "city": "Mediaș"
+    },
+    "BRD.RO": {
+        "cui": "361579",
+        "employees": 6000,
+        "revenue": 3890000000,
+        "website": "https://www.brd.ro",
+        "city": "București"
+    },
+    "SNN.RO": {
+        "cui": "10874881",
+        "employees": 2300,
+        "revenue": 4680533991,
+        "website": "https://www.nuclearelectrica.ro",
+        "city": "București"
+    },
+    "TGN.RO": {
+        "cui": "13068733",
+        "employees": 3996,
+        "revenue": 2212225271,
+        "website": "https://www.transgaz.ro",
+        "city": "Mediaș"
+    },
+    "DIGI.RO": {
+        "cui": "37449310",
+        "employees": 23802,
+        "revenue": 8415000000,
+        "website": "https://www.digi.ro",
+        "city": "București"
+    },
+    "EL.RO": {
+        "cui": "13267221",
+        "employees": 82,
+        "revenue": 11278771,
+        "website": "https://www.electrica.ro",
+        "city": "București"
+    },
+    "M.RO": {
+        "cui": "8422035",
+        "employees": 1758,
+        "revenue": 716937391,
+        "website": "https://www.medlife.ro",
+        "city": "București"
+    },
+    "ONE.RO": {
+        "cui": "38450017",
+        "employees": 100,
+        "revenue": 1500000000,
+        "website": "https://www.one.ro",
+        "city": "București"
+    },
+    "TTS.RO": {
+        "cui": "9089452",
+        "employees": 500,
+        "revenue": 900000000,
+        "website": "https://www.tts-group.ro",
+        "city": "București"
+    },
+    "TEL.RO": {
+        "cui": "13328043",
+        "employees": 2000,
+        "revenue": 2000000000,
+        "website": "https://www.transelectrica.ro",
+        "city": "București"
+    },
+    "AQ.RO": {
+        "cui": "6405371",
+        "employees": 3000,
+        "revenue": 2500000000,
+        "website": "https://aquila.ro",
+        "city": "Ploiești"
+    },
+    "TRP.RO": {
+        "cui": "220610",
+        "employees": 1000,
+        "revenue": 700000000,
+        "website": "https://www.teraplast.ro",
+        "city": "Bistrița"
+    },
+    "ALR.RO": {
+        "cui": "1515374",
+        "employees": 2500,
+        "revenue": 3500000000,
+        "website": "https://www.alro.ro",
+        "city": "Slatina"
+    },
+    "FP.RO": {
+        "cui": "18253260",
+        "employees": 20,
+        "revenue": 0,
+        "website": "https://www.fondulproprietatea.ro",
+        "city": "București"
+    },
+    "IMP.RO": {
+        "cui": "1553483",
+        "employees": 50,
+        "revenue": 100000000,
+        "website": "https://www.impactsa.ro",
+        "city": "București"
+    },
+    "UARG.RO": {
+        "cui": "1872644",
+        "city": "Constanța",
+        "website": "https://www.argus-oil.ro"
+    },
+    "UZC.RO": {
+        "cui": "1343554",
+        "city": "Ploiești",
+        "website": "https://www.uzuc.ro"
+    },
+    "VAC.RO": {
+        "cui": "199222",
+        "city": "Cluj-Napoca",
+        "website": "https://www.prodvinalco.ro"
+    },
+    "COCR.RO": {
+        "cui": "327763",
+        "city": "București",
+        "website": "https://www.cocor.ro"
+    },
+    "COKG.RO": {
+        "cui": "1384767",
+        "city": "Alexandria",
+        "website": "https://www.comalexsa.ro"
+    },
+    "COTM.RO": {
+        "cui": "1633876",
+        "city": "Galați",
+        "website": "https://www.comat-galati.ro"
+    },
+    "COTN.RO": {
+        "cui": "1345008",
+        "city": "Ploiești",
+        "website": "https://www.comrepsa.ro"
+    },
+    "COUT.RO": {
+        "cui": "1579530",
+        "city": "București",
+        "website": "https://www.comturist.ro"
+    },
+    "COVB.RO": {
+        "cui": "826992",
+        "city": "Vaslui",
+        "website": "https://www.confectiivaslui.com"
+    },
+    "CPHA.RO": {
+        "cui": "2269251",
+        "city": "Brăila",
+        "website": "https://www.ceprohart.ro"
+    },
+    "CPLB.RO": {
+        "cui": "12714933",
+        "city": "Buzău",
+        "website": "https://www.ccbz.ro"
+    },
+    "CRMC.RO": {
+        "cui": "1861319",
+        "city": "Constanța",
+        "website": "https://www.carmeco.ro"
+    },
+    "CTUL.RO": {
+        "cui": "8392201",
+        "city": "Tulcea",
+        "website": "https://www.comcerealtulcea.ro"
+    },
+    "DIAS.RO": {
+        "cui": "132",
+        "city": "București",
+        "website": "https://www.diasfin.ro"
+    },
+    "DOIS.RO": {
+        "cui": "742395",
+        "city": "Vatra Dornei",
+        "website": "https://www.dornaturism.ro"
+    },
+    "DUPX.RO": {
+        "cui": "1118838",
+        "city": "Făgăraș",
+        "website": "https://www.duplex.ro"
+    },
+    "EEAI.RO": {
+        "cui": "3276087",
+        "city": "Alba Iulia",
+        "website": "https://www.elco.ro"
+    },
+    "ELCT.RO": {
+        "cui": "557274",
+        "city": "Târgu Secuiesc",
+        "website": "https://www.elco.ro"
+    },
+    "ELEL.RO": {
+        "cui": "2691247",
+        "city": "Suceava",
+        "website": "https://www.elcosuceava.ro"
+    },
+    "ELER.RO": {
+        "cui": "3426320",
+        "city": "Cordun",
+        "website": "https://www.elerom.ro"
+    },
+    "ELJA.RO": {
+        "cui": "790600",
+        "city": "Sibiu",
+        "website": "https://www.electromontaj-carpati.ro"
+    },
+    "ELRD.RO": {
+        "cui": "458807",
+        "city": "București",
+        "website": "https://www.electrecord.ro"
+    },
+    "EMAI.RO": {
+        "cui": "803115",
+        "city": "Mediaș",
+        "website": "https://www.emailul.ro"
+    },
+    "EMTL.RO": {
+        "cui": "1830894",
+        "city": "Timișoara",
+        "website": "https://www.electrometal.ro"
+    },
+    "EPN.RO": {
+        "cui": "2048307",
+        "city": "Piatra Neamț",
+        "website": "https://www.ema.ro"
+    },
+    "FACY.RO": {
+        "cui": "1121175",
+        "city": "Râșnov",
+        "website": "https://www.fsr.ro"
+    },
+    "FAMZ.RO": {
+        "cui": "1625555",
+        "city": "Galați",
+        "website": "https://www.fam.ro"
+    },
+    "FEP.RO": {
+        "cui": "752",
+        "city": "București",
+        "website": "https://www.feper.ro"
+    },
+    "FERO.RO": {
+        "cui": "1709257",
+        "city": "Arad",
+        "website": "https://www.iamba.ro"
+    },
+    "FIMA.RO": {
+        "cui": "199133",
+        "city": "Cluj-Napoca",
+        "website": "https://www.fimaro.ro"
+    },
+    "MODY.RO": {
+        "cui": "824550",
+        "city": "Vaslui",
+        "website": "https://www.moldovasa.ro"
+    },
+    "SINA.RO": {
+        "cui": "574",
+        "city": "București",
+        "website": "https://www.sinatex.ro"
+    },
+    "STNM.RO": {
+        "cui": "2413593",
+        "city": "Mangalia",
+        "website": "https://www.santierulnaval2mai.ro"
+    },
+    "TSLA.RO": {
+        "cui": "9845734",
+        "city": "Brașov",
+        "website": "https://www.transilvanialeasingsicredit.ro"
+    },
+    "COTE.RO": {
+        "cui": "1350020",
+        "employees": 1500,
+        "revenue": 500000000,
+        "website": "https://www.conpet.ro",
+        "city": "Ploiești"
+    },
+    "WINE.RO": {
+        "cui": "38258525",
+        "employees": 600,
+        "revenue": 300000000,
+        "website": "https://purcari.wine",
+        "city": "București"
+    },
+    "SFG.RO": {
+        "cui": "37586457",
+        "employees": 5000,
+        "revenue": 1300000000,
+        "website": "https://www.spheragroup.com",
+        "city": "București"
+    },
+    "BIO.RO": {
+        "cui": "341563",
+        "employees": 400,
+        "revenue": 300000000,
+        "website": "https://www.biofarm.ro",
+        "city": "București"
+    },
+    "AROBS.RO": {
+        "cui": "11291045",
+        "employees": 1200,
+        "revenue": 450000000,
+        "website": "https://arobs.com",
+        "city": "Cluj-Napoca"
+    },
+    "SAFE.RO": {
+        "cui": "28383827",
+        "employees": 50,
+        "revenue": 35000000,
+        "website": "https://safetech.ro",
+        "city": "București"
+    },
+    "BVB.RO": {
+        "cui": "17777754",
+        "employees": 80,
+        "revenue": 50000000,
+        "website": "https://www.bvb.ro",
+        "city": "București"
+    },
+    "ROCE.RO": {
+        "cui": "1158050",
+        "employees": 900,
+        "revenue": 300000000,
+        "website": "https://www.romcarbon.com",
+        "city": "Buzău"
+    },
+    "OIL.RO": {
+        "cui": "2410163",
+        "employees": 950,
+        "revenue": 350000000,
+        "website": "https://oil-terminal.com",
+        "city": "Constanța"
+    },
+    "LION.RO": {
+        "cui": "27384669",
+        "employees": 50,
+        "revenue": 0,
+        "website": "https://lioncapital.ro",
+        "city": "Arad"
+    },
+    "EVER.RO": {
+        "cui": "2816642",
+        "employees": 45,
+        "revenue": 0,
+        "website": "https://evergent.ro",
+        "city": "Bacău"
+    },
+    "INFINITY.RO": {
+        "cui": "3046020",
+        "employees": 30,
+        "revenue": 0,
+        "website": "https://infinitycapital.ro",
+        "city": "Craiova"
+    },
+    "SCD.RO": {
+        "cui": "336206",
+        "employees": 3000,
+        "revenue": 750000000,
+        "website": "https://www.zentiva.ro",
+        "city": "București"
+    },
+    "CMP.RO": {
+        "cui": "788767",
+        "employees": 2000,
+        "revenue": 780000000,
+        "website": "https://compa.ro",
+        "city": "Sibiu"
+    },
+    "SOCP.RO": {
+        "cui": "1894429",
+        "employees": 350,
+        "revenue": 80000000,
+        "website": "https://www.socep.ro",
+        "city": "Constanța"
+    },
+    "RRC.RO": {
+        "cui": "1860712",
+        "employees": 1100,
+        "revenue": 15000000000,
+        "website": "https://rompetrol-rafinare.kmginternational.com",
+        "city": "Năvodari"
+    },
+    "ATB.RO": {
+        "cui": "1973096",
+        "employees": 1400,
+        "revenue": 600000000,
+        "website": "https://www.antibiotice.ro",
+        "city": "Iași"
+    },
+    "TBK.RO": {
+        "cui": "19044296",
+        "employees": 100,
+        "revenue": 120000000,
+        "website": "https://transilvaniabroker.ro",
+        "city": "Bistrița"
+    },
+    "CRC.RO": {
+        "cui": "960322",
+        "employees": 2000,
+        "revenue": 2200000000,
+        "website": "https://chimcomplex.com",
+        "city": "Borzești"
+    },
+    "CMF.RO": {
+        "cui": "569689",
+        "employees": 700,
+        "revenue": 150000000,
+        "website": "https://www.comelf.ro",
+        "city": "Bistrița"
+    },
+    "CNTE.RO": {
+        "cui": "622387",
+        "employees": 300,
+        "revenue": 20000000,
+        "website": "https://conted.ro",
+        "city": "Dorohoi"
+    },
+    "ELMA.RO": {
+        "cui": "414118",
+        "employees": 400,
+        "revenue": 200000000,
+        "website": "https://www.electromagnetica.ro",
+        "city": "București"
+    },
+    "TUFE.RO": {
+        "cui": "108526",
+        "employees": 600,
+        "revenue": 90000000,
+        "website": "https://www.felixspa.com",
+        "city": "Băile Felix"
+    },
+    "ARS.RO": {
+        "cui": "950531",
+        "employees": 1800,
+        "revenue": 450000000,
+        "website": "https://www.aerostar.ro",
+        "city": "Bacău"
+    },
+    "RPH.RO": {
+        "cui": "1962437",
+        "employees": 800,
+        "revenue": 600000000,
+        "website": "https://www.ropharma.ro",
+        "city": "Brașov"
+    },
+    "COMI.RO": {
+        "cui": "1118180",
+        "employees": 200,
+        "revenue": 50000000,
+        "website": "https://www.condmag.ro",
+        "city": "Brașov"
+    },
+    "ALU.RO": {
+        "cui": "10041705",
+        "employees": 150,
+        "revenue": 100000000,
+        "website": "https://www.alumil.ro",
+        "city": "București"
+    },
+    "PTR.RO": {
+        "cui": "1363683",
+        "employees": 300,
+        "revenue": 80000000,
+        "website": "https://rompetrolwellservices.kmginternational.com",
+        "city": "Ploiești"
+    },
+    "EBS.RO": {
+        "cui": "FOREIGN",
+        "employees": 45000,
+        "revenue": 40000000000,
+        "website": "https://www.erstegroup.com",
+        "city": "Viena"
+    },
+    "BRNA.RO": {
+        "cui": "1152010",
+        "employees": 150,
+        "revenue": 10000000,
+        "website": "https://www.romnav.ro",
+        "city": "Brăila"
+    },
+    "BNET.RO": {
+        "cui": "21181848",
+        "employees": 300,
+        "revenue": 45000000,
+        "website": "https://www.bittnet.ro",
+        "city": "București"
+    },
+    "ASC.RO": {
+        "cui": "21482859",
+        "employees": 50,
+        "revenue": 8000000,
+        "website": "https://ascendia.ro",
+        "city": "București"
+    },
+    "AVIO.RO": {
+        "cui": "2322630",
+        "employees": 300,
+        "revenue": 15000000,
+        "website": "https://www.acv.ro",
+        "city": "Craiova"
+    },
+    "BRCR.RO": {
+        "cui": "1007780",
+        "employees": 400,
+        "revenue": 20000000,
+        "website": "https://www.braiconf.ro",
+        "city": "Brăila"
+    },
+    "BUCU.RO": {
+        "cui": "55",
+        "employees": 50,
+        "revenue": 7000000,
+        "website": "https://bucurobor.ro",
+        "city": "București"
+    },
+    "BUCV.RO": {
+        "cui": "26",
+        "employees": 60,
+        "revenue": 6000000,
+        "website": "https://bucur.ro",
+        "city": "București"
+    },
+    "CEPO.RO": {
+        "cui": "409950",
+        "employees": 100,
+        "revenue": 5000000,
+        "website": "https://ceprocim.ro",
+        "city": "București"
+    },
+    "ELV.RO": {
+        "cui": "16187740",
+        "employees": 200,
+        "revenue": 12000000,
+        "website": "https://elvila.ro",
+        "city": "București"
+    },
+    "ELZY.RO": {
+        "cui": "1109918",
+        "employees": 800,
+        "revenue": 50000000,
+        "website": "https://electroprecizia.ro",
+        "city": "Săcele"
+    },
+    "IPRU.RO": {
+        "cui": "569368",
+        "employees": 300,
+        "revenue": 25000000,
+        "website": "https://iproeb.ro",
+        "city": "Bistrița"
+    },
+    "LIH.RO": {
+        "cui": "16335122",
+        "employees": 80,
+        "revenue": 10000000,
+        "website": "https://www.lifeishard.ro",
+        "city": "Florești"
+    },
+    "MACO.RO": {
+        "cui": "2165840",
+        "employees": 100,
+        "revenue": 3000000,
+        "website": "https://www.macofil.ro",
+        "city": "Târgu Jiu"
+    },
+    "METY.RO": {
+        "cui": "927692",
+        "employees": 50,
+        "revenue": 2000000,
+        "website": "https://www.mecanicarotes.ro",
+        "city": "Târgoviște"
+    },
+    "MOBT.RO": {
+        "cui": "732009",
+        "employees": 200,
+        "revenue": 5000000,
+        "website": "https://www.mobilaradauti.ro",
+        "city": "Rădăuți"
+    },
+    "MOIB.RO": {
+        "cui": "792735",
+        "employees": 100,
+        "revenue": 15000000,
+        "website": "https://www.boromir.ro",
+        "city": "Sibiu"
+    },
+    "MORA.RO": {
+        "cui": "1928373",
+        "employees": 150,
+        "revenue": 4000000,
+        "website": "https://www.mopan.ro",
+        "city": "Roman"
+    },
+    "NCHI.RO": {
+        "cui": "202425",
+        "employees": 5,
+        "revenue": 1000000,
+        "website": "https://napochimimobiliare.ro",
+        "city": "Cluj-Napoca"
+    },
+    "PRIB.RO": {
+        "cui": "1599878",
+        "employees": 10,
+        "revenue": 1000000,
+        "website": "https://primcom.ro",
+        "city": "București"
+    },
+    "PRSN.RO": {
+        "cui": "29094000",
+        "employees": 600,
+        "revenue": 40000000,
+        "website": "https://prospectiuni.ro",
+        "city": "București"
+    },
+    "RCHI.RO": {
+        "cui": "420556",
+        "employees": 200,
+        "revenue": 10000000,
+        "website": "https://grandhotel.ro",
+        "city": "București"
+    },
+    "REFE.RO": {
+        "cui": "199125",
+        "employees": 250,
+        "revenue": 10000000,
+        "website": "https://remarul.eu",
+        "city": "Cluj-Napoca"
+    },
+    "RETZ.RO": {
+        "cui": "2132170",
+        "employees": 20,
+        "revenue": 500000,
+        "website": "https://retezat.ro",
+        "city": "Sibiu"
+    },
+    "SCDM.RO": {
+        "cui": "316907",
+        "employees": 50,
+        "revenue": 15000000,
+        "website": "https://unireashop.ro",
+        "city": "București"
+    },
+    "SEVE.RO": {
+        "cui": "1605389",
+        "employees": 300,
+        "revenue": 15000000,
+        "website": "https://severnav.ro",
+        "city": "Drobeta-Turnu Severin"
+    },
+    "COEC.RO": {
+        "marketCap": 86170783,
+        "cui": "RO-LISTED",
+        "city": "București"
+    },
+    "COET.RO": {
+        "marketCap": 8116615,
+        "cui": "RO-LISTED",
+        "city": "București"
+    },
+    "COKJ.RO": {
+        "marketCap": 66410000,
+        "cui": "RO-LISTED",
+        "city": "Brăila"
+    },
+    "COMY.RO": {
+        "marketCap": 1620120,
+        "cui": "RO-LISTED",
+        "city": "Giurgiu"
+    },
+    "CONK.RO": {
+        "marketCap": 18547178,
+        "cui": "RO-LISTED",
+        "city": "Buzău"
+    },
+    "CRPC.RO": {
+        "cui": "7811897074",
+        "city": "Poznan",
+        "website": "http://www.carpathiacapital.eu"
+    }
+}

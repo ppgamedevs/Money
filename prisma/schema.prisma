@@ -1,0 +1,120 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model Company {
+  id              String   @id @default(cuid())
+  slug            String   @unique
+  name            String
+  registrationCode String  @unique // CUI
+  foundedYear     Int?
+  city            String?
+  caenCode        String?  // Industry code
+  
+  // Latest financial snapshots (denormalized for speed)
+  latestRevenue   Float?
+  latestProfit    Float?
+  employees       Int?
+  
+  // Market Data (CoinMarketCap style)
+  isPublic         Boolean  @default(false)
+  stockSymbol      String?  // e.g. "M" or null for private
+  stockPrice       Float?   // e.g. 15.4 (RON or EUR normalized)
+  marketCap        Float?   // Primary valuation metric
+  dayChangePercent Float?   // e.g. +5.2 or -1.1
+
+  // Branding
+  website         String?
+  logoUrl         String?
+  
+  // RoMC Metrics
+  romcScore       Int?     // 0-100
+  valuationMin    Float?   // Keep for private companies ranges
+  valuationMax    Float?
+  
+  // Metadata
+  isVerified      Boolean  @default(false)
+  updatedAt       DateTime @updatedAt
+  
+  // Relations
+  snapshots       FinancialSnapshot[]
+  highlights      CompanyHighlight[]
+  claims          Claim[]
+  signals         IntentSignal[]
+  people          Person[]
+}
+
+model CompanyHighlight {
+  id        String   @id @default(cuid())
+  companyId String
+  title     String   // e.g. "Turnover 2024"
+  content   String   // e.g. "Exceeded 550M Euro..."
+  order     Int      @default(0)
+  createdAt DateTime @default(now())
+  
+  company   Company  @relation(fields: [companyId], references: [id])
+}
+
+model FinancialSnapshot {
+  id        String   @id @default(cuid())
+  companyId String
+  year      Int
+  revenue   Float
+  profit    Float
+  employees Int
+  source    String   // e.g. "Public Data 2024"
+  company   Company  @relation(fields: [companyId], references: [id])
+}
+
+model IntentSignal {
+  id        String   @id @default(cuid())
+  type      String   // "INVEST", "BUY", "PARTNER"
+  companyId String
+  userId    String   // In a real app with Auth, this would link to a User model
+  createdAt DateTime @default(now())
+  
+  // Relation to Company
+  company   Company  @relation(fields: [companyId], references: [id])
+}
+
+model Claim {
+  id        String   @id @default(cuid())
+  status    String   // PENDING, APPROVED, REJECTED
+  companyId String
+  userId    String
+  createdAt DateTime @default(now())
+  
+  company   Company  @relation(fields: [companyId], references: [id])
+}
+
+model Person {
+  id        String @id @default(cuid())
+  name      String
+  role      String // "Administrator", "Actionar"
+  companyId String
+  company   Company @relation(fields: [companyId], references: [id])
+}
+
+model UserPoints {
+  id        String   @id @default(cuid())
+  userId    String   @unique
+  total     Int      @default(0)
+  history   PointTransaction[]
+}
+
+model PointTransaction {
+  id           String   @id @default(cuid())
+  userPointsId String
+  amount       Int
+  reason       String   // "DAILY_LOGIN", "UNLOCK_DATA"
+  createdAt    DateTime @default(now())
+  userPoints   UserPoints @relation(fields: [userPointsId], references: [id])
+}

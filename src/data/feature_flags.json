@@ -1,0 +1,6 @@
+{
+    "useEodhdApi": true,
+    "useAnafApi": true,
+    "useTermeneApi": false,
+    "maintenanceMode": false
+}

@@ -1,0 +1,37 @@
+MODY|MOLDOVA VASLUI|Vaslui
+SINA|Sinatex S.A.|Bucharest
+STNM|S.C. Santierul Naval 2 Mai S.A.|Mangalia
+TSLA|Transilvania Leasing IFN SA|Brasov
+TUAA|S.C. Turism Covasna S.A.|Covasna
+COEC|Conect Business Park S.A.|Bucharest
+COET|COMET SA BUCURESTI|Bucharest
+COKJ|Concivia SA (Braila)|Braila
+COMY|Comat SA (Giurgiu)|Fratesti
+CONK|CONCAS BUZAU|Buzau
+CORO|S.C. Constructii Feroviare Galati S.A.|Galati
+COTM|S.C. Comat Galati S.A.|Galati
+COTN|SC Comrep SA|Ploiesti
+COUT|COMTURIST BUCURESTI|Bucharest
+COVB|S.C. Confectii Vaslui S.A.|Vaslui
+CPHA|Ceprohart S.A.|Braila
+CPLB|SC Constructii Complexe Buzau SA|Buzau
+CRMC|S.C. Carmeco S.A.|Constanta
+CRPC|Carpathia Capital Alternatywna Spolka Inwestycyjna S.A.|Poznan
+CTUL|S.C. Comcereal S.A. Tulcea|Tulcea
+DIAS|Diasfin SA Bucuresti|Bucharest
+DOIS|SC Dorna Turism SA|Vatra Dornei
+DUPX|SC Duplex SA|Fagaras
+EEAI|S.C. Electroconstructia Elco Alba Iulia S.A.|Alba Iulia
+ELCT|S.C. EL-CO S.A.|Targu Secuiesc
+ELEL|S.C. Electroconstructia Elco SA|Suceava
+ELER|ELEROM ROMAN|Cordun
+ELJA|S.C. Electromontaj Carpati S.A.|Sibiu
+ELRD|S.C. Electrecord S.A.|Bucharest
+EMAI|S.C. Emailul S.A.|Medias
+EMTL|ELECTROMETAL TIMISOARA|Timisoara
+EPN|Societatea Comerciala Ema S.A.|Piatra Neamt
+FACY|Fabrica de Scule Rasnov S.A.|Poiana Brasov
+FAMZ|S.C. Fabrica De Accesorii Metalice Fam S.A|Galati
+FEP|SC Feper S.A.|Bucharest
+FERO|IAMBA Arad S.A.|Arad
+FIMA|S.C. Fimaro S.A.|Cluj-Napoca

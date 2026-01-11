@@ -30,6 +30,7 @@ model Company {
   stockPrice       Float?   // e.g. 15.4 (RON or EUR normalized)
   marketCap        Float?   // Primary valuation metric
   dayChangePercent Float?   // e.g. +5.2 or -1.1
+  currency        String?   @default("RON")
 
   // Branding
   website         String?
